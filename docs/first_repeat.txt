@@ -1,0 +1,31 @@
+      Init                 Mix  38    -8.5 /   -8.3 dB
+      Slapback Mic         Mix  40    -7.5 /   -7.3 dB
+      Tin Can Room         Mix  35   -11.2 /   -9.8 dB
+      Pipe Flange          Mix  34   -10.8 /   -8.9 dB
+      Cheap Chorus         Mix  45    -6.4 /   -5.8 dB
+      Karaoke Night        Mix  42    -8.3 /   -8.1 dB
+      Warm Eighths         Mix  38    -9.0 /   -8.7 dB
+      Dotted Singer        Mix  40   -10.0 /   -9.7 dB
+      Quarter Ping         Mix  42    -8.7 /   -8.5 dB
+      Wide Twin Chips      Mix  40    -8.6 /   -8.4 dB
+      Dub Throw            Mix  38   -10.1 /   -9.8 dB
+      Crushed Ballad       Mix  42    -8.5 /   -8.4 dB
+      Frog In A Well       Mix  38   -10.1 /   -9.9 dB
+      Two Second Ruin      Mix  29   -10.9 /  -11.1 dB
+      Hiss Cathedral       Mix  40    -8.5 /   -8.5 dB
+      Siren Steps          Mix  40    -8.6 /   -8.4 dB
+      Seasick Tape         Mix  38    -9.5 /   -9.2 dB
+      Squelch Repeats      Mix  45    -4.6 /   -2.9 dB
+      Synced Wah Echo      Mix  38    -7.7 /   -7.6 dB
+      Ring Around          Mix  30    -9.0 /  -12.4 dB
+      Swoop Down           Mix  30   -11.9 /  -11.5 dB
+      Mush Mouth           Mix  45    -7.8 /   -8.0 dB
+      Half Clock Choir     Mix  38    -9.6 /   -9.8 dB
+      Broken Words         Mix  30   -10.2 /  -10.4 dB
+      Gated Damage         Mix  34    -9.9 /  -11.8 dB
+      Empty Stage Drone    Mix  30    -8.9 /   -9.2 dB
+      Havoc Machine        Mix  30   -10.5 /   -7.1 dB
+      Bent: Shorted Pin    Mix  24   -13.1 /   -8.8 dB
+      Bent: Flat Battery   Mix  38   -11.0 /  -10.4 dB
+      Bent: Lost Address   Mix  45    -8.3 /   -8.0 dB
+      Bent: Latched Up     Mix  38   -10.2 /  -10.0 dB

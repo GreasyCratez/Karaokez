@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "karaokez",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["delay", "echo", "lo-fi", "noise", "filter", "stereo", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "stereo"],
+  "vst3": "Fx|Delay"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Karaokez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Krok",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "KARAOKEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Time" },
+    { "parameter": 2, "label": "Feedbk" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Cutoff" },
+    { "parameter": 10, "label": "Peak" },
+    { "parameter": 14, "label": "Depth" }
+  ],
+  "file32": "VST/karaokez-arm32.so",
+  "file64": "VST/karaokez-arm64.so",
+  "description": "A cheap 1-bit echo chip pushed much too far",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+CPU, share of one PC core, best of 7
+  default, 300 ms          before 0.96 %   after 0.82 %
+  everything on, 300 ms    before 2.22 %   after 1.85 %
+  everything on, 30 ms     before 3.03 %   after 2.44 %
+Against the engine before this change, same input:
+  200 Hz triangle  delay swings 254..354 ms; chip clock off the old one by at most 0.0000 %; audio difference -25.1 dB (old against itself with 1e-6 added: -28.1 dB), envelope -34.1 dB
+  200 Hz square    delay swings 217..413 ms; chip clock off the old one by at most 0.0000 %; audio difference -26.5 dB (old against itself with 1e-6 added: -34.5 dB), envelope -34.3 dB
